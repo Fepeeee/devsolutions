@@ -1,0 +1,37 @@
+body {
+    
+    
+    background-color: rgb(239, 170, 255);
+    font-family: Arial;
+    text-align: center;
+    margin: 0;
+}
+
+.principal {
+    background-color: purple;
+    color: white;
+    padding: 100px 20px;
+}
+
+button {
+    background-color: yellow;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+#funcionalidades {
+    background-color: white;
+    padding: 50px;
+    display: none;
+}
+
+#contato {
+    background-color: lightgray;
+    padding: 50px;
+    display: none;
+}
+
+input {
+    padding: 10px;
+}
